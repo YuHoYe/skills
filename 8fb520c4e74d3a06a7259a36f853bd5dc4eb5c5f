@@ -1,0 +1,23 @@
+README.md
+  ca7d3c82849de5d0 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "8fb520c4e74d3a06a7259a36f853bd5dc4eb5c5f",
+  "prompts": {
+    "ca7d3c82849de5d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "53015129-fe86-42c8-8386-42411e69af29",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Yuho <yuhoye@gmail.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
