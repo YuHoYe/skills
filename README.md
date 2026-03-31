@@ -5,7 +5,7 @@ Personal Claude Code skills collection.
 ## Install
 
 ```bash
-npx skills add niceyuho/yuho-skills --agent claude-code
+npx skills add YuHoYe/yuho-skills --agent claude-code
 ```
 
 ## Skills
